@@ -3,7 +3,7 @@
 
 您可以通过右侧边栏中的链接浏览页面。
 
-如果您有任何建议、提示或发现拼写错误或语法错误等问题，请在 **[Discord 服务器](https://discord.gg/SingularisInteraction)** 中通知我们，或 [**创建 Issues**](https://github.com/tModLoader/tModLoader/issues/new/choose) 以提出更改建议。
+如果您有任何建议、提示或发现拼写错误或语法错误等问题，请在 **[Discord 服务器](https://discord.gg/SingularisInteraction)** 中通知我们，或 [**创建 Issues**](https://github.com/TrifingZW/SingularisInteraction/issues/new/choose) 以提出更改建议。
 
 以下是可用于了解有关 API 的更多信息的 Wiki 页面的结构化列表。
 
